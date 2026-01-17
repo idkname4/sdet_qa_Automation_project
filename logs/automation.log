@@ -1,0 +1,48 @@
+15:49;04.857 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:49;04.875 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:49;04.883 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+15:49;04.885 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:49;04.891 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:49;04.891 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:49;04.892 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:49;04.894 [main] INFO  org.testng.internal.Utils -[Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:49;05.114 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\HP\AppData\Local\Temp\testng-eclipse--1868464340\testng-customsuite.xml
+
+15:49;05.394 [main] INFO  org.testng.internal.Utils -[Utils] DynamicGraphHelper.createDynamicGraph() took 61 ms.
+15:49;24.063 [main] INFO  testCases.TC_AccountRegistrationTest -SSSSTTAARRTTTIINNGG
+15:49;24.498 [main] INFO  testCases.TC_AccountRegistrationTest -clicked on myaccount lnk
+15:49;25.591 [main] INFO  testCases.TC_AccountRegistrationTest -clicked on register lnk
+15:49;25.704 [main] INFO  testCases.TC_AccountRegistrationTest -Providing custome details
+15:49;30.250 [main] INFO  testCases.TC_AccountRegistrationTest -validating expected mssg
+15:49;30.509 [main] INFO  testCases.TC_AccountRegistrationTest -FFFIIINNNIISSSHHHEEDDD
+15:49;32.896 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.jq.Main@10667848: 285 ms
+15:49;32.898 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.FailedReporter@191a709b: 1 ms
+15:49;32.936 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.XMLReporter@616b241a: 36 ms
+15:49;32.954 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.EmailableReporter2@6ee8dcd3: 17 ms
+15:49;32.967 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.reporters.JUnitReportReporter@cfbc8e8: 12 ms
+15:49;32.967 [main] INFO  org.testng.internal.Utils -[TestNG] Time taken by org.testng.internal.ExitCodeListener@3bead518: 0 ms
+16:21;36.092 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+16:22;27.571 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+16:24;34.344 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+16:29;42.078 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+16:30;46.798 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+16:50;57.687 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+17:04;52.968 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
+19:15;46.450 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  E:\maven_sdet\master.xml
+
